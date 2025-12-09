@@ -129,6 +129,9 @@ src/
 - **`passo-a-passo.md`** - Roadmap do projeto
 - **`implementacoes.md`** - Checklist de tarefas
 - **`changelog.md`** - Histórico de mudanças
+- **`SCRIPTS-BANCO-DADOS.md`** - Scripts e schema do Neo4j (DDL equivalente)
+- **`VERIFICACAO-PROPOSTA.md`** - Verificação de atendimento aos requisitos
+- **`CLOUDINARY_SETUP.md`** - Guia de configuração do Cloudinary
 
 ## 🧪 Testando a API
 
