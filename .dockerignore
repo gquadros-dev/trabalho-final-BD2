@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+.gitignore
+.env*.local
+*.log
+.DS_Store
+README.md
+changelog.md
+guia-como-trabalhar.md
+implementacoes.md
+passo-a-passo.md
+
